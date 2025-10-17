@@ -1,294 +1,205 @@
-<!DOCTYPE html>
+<!DOCTYPE html> 
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ilham Nait Mbarek | Full Stack Developer</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-  <!-- HERO -->
-  <header id="home" class="b-image">
-  <!-- Language Switch -->
-  <button class="btn btn-sm btn-light lang-btn" onclick="switchLang()">EN/FR</button>
-  
-    <h1>Ilham Nait Mbarek</h1>
-    <p data-fr="Développeuse Full Stack"
-       data-en="Full Stack Developer">
-       Développeuse Full Stack
-    </p>
-	<div class="d-flex px-1">
-    <a href="#about" class="btn-custom mt-4 mx-2 expbg" data-fr="Découvrir mon profil" data-en="Discover my profile">
-      Découvrir mon profil
-    </a>
-	<a href="#projects" class="btn-custom mt-4 mx-2 expbg" data-fr="Expériences" data-en="Experiences">
-      Expériences
-    </a>
-	<a href="#education" class="btn-custom mt-4 mx-2 expbg" data-fr="Formation" data-en="education">
-      Formation
-    </a>
-	<a href="#skills" class="btn-custom mt-4 mx-2 expbg" data-fr="Compétences" data-en="Skills">
-      Compétences
-    </a>
-	<a href="#contact" class="btn-custom mt-4 mx-2 expbg" data-fr="Contact" data-en="Contact">
-      Contact
-    </a>
-	</div>
-  </header>
-
-  <!-- ABOUT -->
-  <section id="about" class="container text-center animate-on-scroll">
-    <h2 data-fr="À propos de moi" data-en="About Me">À propos de moi</h2>
-    <p data-fr="Développeuse web full stack avec plus de 5 ans d’expérience dans la conception, le développement et la maintenance d’applications web performantes et évolutives,
-	en PHP orienté objet (7+), JavaScript, HTML/CSS et SQL (MySQL, MS SQL Server). Expérience complète du cycle de vie logiciel : analyse technique, conception, développement,
-	tests unitaires, déploiement et support. Habituée aux environnements Agile/Scrum avec une forte capacité à résoudre les problèmes et à transformer des besoins complexes en solutions fiables et maintenables.
-	Maîtrise des API REST, du design responsive et de l’optimisation des performances."
-       data-en="Full Stack Web Developer with 5+ years of experience delivering scalable, high-performance web applications using Object-Oriented PHP (7+), JavaScript, HTML/CSS,
-	   and SQL (MySQL, MS SQL Server). Skilled in full software development lifecycle (SDLC) from technical analysis and design to development, unit testing, deployment,
-	   and maintenance. Experienced in Agile/Scrum environments with strong problem-solving skills and the ability to transform complex business needs into reliable, maintainable solutions.
-	   Proven track record working with REST APIs, responsive UI design, and database optimization.">
-      Développeuse web full stack avec plus de 5 ans d’expérience dans la conception, le développement et la maintenance d’applications web performantes et évolutives,
-	en PHP orienté objet (7+), JavaScript, HTML/CSS et SQL (MySQL, MS SQL Server). Expérience complète du cycle de vie logiciel : analyse technique, conception, développement,
-	tests unitaires, déploiement et support. Habituée aux environnements Agile/Scrum avec une forte capacité à résoudre les problèmes et à transformer des besoins complexes en solutions fiables et maintenables.
-	Maîtrise des API REST, du design responsive et de l’optimisation des performances.
-    </p>
-  </section>
-
-  <!-- PROJECTS -->
-<section id="projects" class="container py-5">
-  <h2 class="text-center mb-5" data-fr="Expériences Professionnelles" data-en="Professional Experience">Expériences Professionnelles</h2>
-  
-  <div class="timeline mx-5">
-    <!-- ENGIE -->
-    <div class="timeline-item mb-4">
-      <h5 class="px-4" data-fr="Développeuse Full Stack – ENGIE (Capgemini France & Maroc)" data-en="Full Stack Developer – ENGIE (Capgemini France & Morocco)">Développeuse Full Stack – ENGIE (Capgemini France & Maroc)</h5>
-      <span class="text mx-4" data-fr="Fév. 2024 – Juil. 2025 / Sept. 2021 – Janv. 2024" data-en="Feb. 2024 – Jul. 2025 / Sept. 2021 – Jan. 2024">Fév. 2024 – Juil. 2025 / Sept. 2021 – Janv. 2024</span>
-      <button class="btn btn-sm btn-outline-detail mt-2" data-bs-toggle="modal" data-fr="Voir détails" data-en="See details" data-bs-target="#expEngie">Voir détails</button>
-    </div>
-
-    <!-- PSA -->
-    <div class="timeline-item mb-4">
-      <h5 class="px-4" data-fr="Développeuse Full Stack – PSA (Capgemini Maroc)" data-en="Full Stack Developer – PSA (Capgemini Morocco)">Développeuse Full Stack – PSA (Capgemini Maroc)</h5>
-      <span class="text mx-4" data-fr="Août 2020 – Août 2021" data-en="Aug. 2020 – Aug. 2021">Août 2020 – Août 2021</span>
-      <button class="btn btn-sm btn-outline-detail mt-2" data-bs-toggle="modal" data-fr="Voir détails" data-en="See details" data-bs-target="#expPsa">Voir détails</button>
-    </div>
-
-    <!-- D.U.C.K-ess -->
-    <div class="timeline-item mb-4">
-      <h5 class="px-4" data-fr="Développeuse Web – D.U.C.K-ess" data-en="Web Developer – D.U.C.K-ess">Développeuse Web – D.U.C.K-ess</h5>
-      <span class="text mx-4" data-fr="Déc. 2019 – Mars 2020" data-en="Dec. 2019 – Mar. 2020">Déc. 2019 – Mars 2020</span>
-      <button class="btn btn-sm btn-outline-detail mt-2" data-bs-toggle="modal" data-fr="Voir détails" data-en="See details" data-bs-target="#expDuck">Voir détails</button>
-    </div>
-
-    <!-- Stages -->
-    <div class="timeline-item">
-      <h5 class="px-4" data-fr="Développeuse Web (Stages) – MIT Agency & RADEEMA" data-en="Web Developer (Internships) – MIT Agency & RADEEMA">Développeuse Web (Stages) – MIT Agency & RADEEMA</h5>
-      <span class="text mx-4">2018 – 2019</span>
-      <button class="btn btn-sm btn-outline-detail mt-2" data-bs-toggle="modal" data-fr="Voir détails" data-en="See details" data-bs-target="#expStages">Voir détails</button>
-    </div>
-  </div>
-</section>
-
-
-<!-- ======================= MODALS ======================= -->
-
-<!-- ENGIE -->
-<div class="modal fade" id="expEngie" tabindex="-1">
-  <div class="modal-dialog modal-lg modal-dialog-centered">
-    <div class="modal-content rounded-4 shadow">
-      <div class="modal-header">
-        <h5 class="modal-title" data-fr="Développeuse Full Stack – ENGIE" data-en="Full Stack Developer – ENGIE">Développeuse Full Stack – ENGIE</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-      </div>
-      <div class="modal-body">
-        <ul>
-          <li data-fr="Pilotage technique et évolution d’applications métiers complexes (systèmes RH)." data-en="Led the technical evolution and maintenance of complex HR and business applications.">Pilotage technique et évolution d’applications métiers complexes (systèmes RH).</li>
-          <li data-fr="Développement en PHP OO 7+, JavaScript, MySQL." data-en="Designed and developed application layers (UI, business logic, and data access) using PHP OO 7+, JavaScript, MySQL.">Développement en PHP OO 7+, JavaScript, MySQL.</li>
-          <li data-fr="Tests unitaires (PHPUnit) et support aux tests d’acceptation." data-en="Created and executed unit tests using PHPUnit; provided support for acceptance testing.">Tests unitaires (PHPUnit) et support aux tests d’acceptation.</li>
-          <li data-fr="Intégration d’API REST et SOAP." data-en="Integrated and documented REST and SOAP APIs for internal and external services.">Intégration d’API REST et SOAP.</li>
-          <li data-fr="Agile Scrum : planification, revues de code, amélioration continue." data-en="Collaborated in Agile (Scrum) teams, including sprint planning, backlog refinement, and code reviews.">Agile Scrum : planification, revues de code, amélioration continue.</li>
-          <li data-fr="Analyse technique et résolution de bugs critiques en production." data-en="Diagnosed and resolved critical production issues, ensuring system stability.">Analyse technique et résolution de bugs critiques en production.</li>
-        </ul>
-          <span class="badge bg-primary">PHP</span>
-          <span class="badge bg-warning text-dark">JavaScript</span>
-          <span class="badge bg-info text-dark">Bootstrap</span>
-          <span class="badge bg-success">CSS</span>
-          <span class="badge bg-secondary text-dark">SQL</span>
-          <span class="badge bg-danger">API</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- PSA -->
-<div class="modal fade" id="expPsa" tabindex="-1">
-  <div class="modal-dialog modal-lg modal-dialog-centered">
-    <div class="modal-content rounded-4 shadow">
-      <div class="modal-header">
-        <h5 class="modal-title" data-fr="Développeuse Full Stack – PSA" data-en="Full Stack Developer – PSA">Développeuse Full Stack – PSA</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-      </div>
-      <div class="modal-body">
-        <ul>
-          <li data-fr="Développement et optimisation en PHP OO et SQL." data-en="Developed and optimized PHP OO features and SQL queries to improve performance.">Développement et optimisation en PHP OO et SQL.</li>
-          <li data-fr="Automatisation de workflows avec Symfony." data-en="Automated workflows using Symfony framework.">Automatisation de workflows avec Symfony.</li>
-          <li data-fr="Contribution aux cycles Agile : conception, développement, mise en production." data-en="Participated in Agile delivery cycles, contributing to technical design, iterative development, and deployments.">Contribution aux cycles Agile : conception, développement, mise en production.</li>
-          <li data-fr="Encadrement et accompagnement de nouveaux développeurs." data-en="Mentored junior developers and provided technical guidance.">Encadrement et accompagnement de nouveaux développeurs.</li>
-        </ul>
-          <span class="badge bg-primary">PHP</span>
-          <span class="badge bg-warning text-dark">JavaScript</span>
-          <span class="badge bg-info text-dark">Bootstrap</span>
-          <span class="badge bg-success">CSS</span>
-          <span class="badge bg-secondary text-dark">SQL</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- D.U.C.K-ess -->
-<div class="modal fade" id="expDuck" tabindex="-1">
-  <div class="modal-dialog modal-lg modal-dialog-centered">
-    <div class="modal-content rounded-4 shadow">
-      <div class="modal-header">
-        <h5 class="modal-title" data-fr="Développeuse Web – D.U.C.K-ess" data-en="Web Developer – D.U.C.K-ess">Développeuse Web – D.U.C.K-ess</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-      </div>
-      <div class="modal-body">
-        <ul>
-          <li data-fr="Conception et développement de sites vitrines et gestion des membres en PHP7, JavaScript, MySQL.." data-en="Built showcase websites and custom member management systems using PHP7, JavaScript, MySQL.">Conception et développement de sites vitrines et gestion des membres en PHP7, JavaScript, MySQL.</li>
-          <li data-fr="Design responsive multi-navigateurs et mobiles." data-en="Implemented responsive design principles for cross-browser and mobile compatibility.">Design responsive multi-navigateurs et mobiles.</li>
-        </ul>
-          <span class="badge bg-primary">PHP</span>
-          <span class="badge bg-warning text-dark">JavaScript</span>
-          <span class="badge bg-info text-dark">Bootstrap</span>
-          <span class="badge bg-success">CSS</span>
-          <span class="badge bg-secondary text-dark">SQL</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Stages -->
-<div class="modal fade" id="expStages" tabindex="-1">
-  <div class="modal-dialog modal-lg modal-dialog-centered">
-    <div class="modal-content rounded-4 shadow">
-      <div class="modal-header">
-        <h5 class="modal-title" data-fr="Développeuse Web (Stages) – MIT Agency & RADEEMA" data-en="Web Developer (Internships) – MIT Agency & RADEEMA">Développeuse Web (Stages) – MIT Agency & RADEEMA</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-      </div>
-      <div class="modal-body">
-        <ul>
-          <li data-fr="Développement d’applications web et d’outils internes." data-en="Developed web applications and internal tools for process automation.">Développement d’applications web et d’outils internes.</li>
-          <li data-fr="Gestion de bases de données relationnelles et génération de rapports." data-en="Managed relational databases and generated analytical reports.">Gestion de bases de données relationnelles et génération de rapports.</li>
-          <li data-fr="MIT Agency : CMS personnalisé sous WordPress + UI/UX." data-en="MIT Agency: Built a custom CMS based on WordPress and collaborated with designers for consistent UI/UX."><b>MIT Agency</b> : CMS personnalisé sous WordPress + UI/UX.</li>
-          <li data-fr="RADEEMA : appli interne de gestion dotations téléphoniques avec Java EE, JSF, JPA, JasperReports, Oracle." data-en="RADEEMA: Developed an internal application for telecom and staff resource management using Java EE, JSF, JPA, iReport Jasper, PrimeFaces, Oracle."><b>RADEEMA</b> : appli interne de gestion dotations téléphoniques avec Java EE, JSF, JPA, JasperReports, Oracle.</li>
-        </ul>
-          <span class="badge bg-primary">WordPress</span>
-          <span class="badge bg-warning text-dark">Java EE</span>
-          <span class="badge bg-info text-dark">JSF</span>
-          <span class="badge bg-danger">Oracle</span>
-      </div>
-    </div>
-  </div>
-</div>
-<!-- FORMATION MODERNE -->
-<section id="education" class="py-5 bg-gray-900">
-  <div class="container">
-    <h2 class="text-4xl font-bold text-center mb-10" data-fr="Formation" data-en="Education">🎓 Formation</h2>
-    <div class="row g-4 justify-content-center pt-4">
-      
-      <!-- Master -->
-      <div class="col-md-5">
-        <div class="card expbg shadow-lg border-0 rounded-4 h-100 transition transform hover:-translate-y-2 hover:shadow-2xl">
-          <div class="card-body">
-            <h5 class="text-cyan-400 text-xl font-bold mb-2" data-fr="Master Spécialisé en Ingénierie des Systèmes Informatiques" data-en="Master’s Degree in Computer Systems Engineering">Master Spécialisé en Ingénierie des Systèmes Informatiques</h5>
-            <p class="text-gray-300 mb-1" data-fr="ISGA Marrakech, Maroc (2019)" data-en="ISGA Marrakech, Morocco (2019)"> ISGA Marrakech, Maroc (2019)</p>
-            <span class="badge bg-cyan-500 text-black p-0 rounded-pill" data-fr="Évaluation WES : maîtrise canadienne" data-en="WES Evaluation: Equivalent to a Canadian Master’s Degree">Évaluation WES : maîtrise canadienne</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bac -->
-      <div class="col-md-5">
-        <div class="card expbg shadow-lg border-0 rounded-4 h-100 transition transform hover:-translate-y-2 hover:shadow-2xl">
-          <div class="card-body">
-            <h5 class="text-cyan-400 text-xl font-bold mb-2" data-fr="Baccalauréat Scientifique" data-en="Scientific Baccalaureate">Baccalauréat Scientifique</h5>
-            <p class="text-gray-300 mb-0" data-fr="Marrakech, Maroc (2014)" data-en="Marrakech, Morocco (2014)">Marrakech, Maroc (2014)</p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-  <!-- SKILLS -->
-  <section id="skills" class="container text-center py-12">
-  <h2 data-fr="Compétences" data-en="Skills" class="text-2xl font-bold mb-6">
-    Compétences
-  </h2>
-
-  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
-
-    <!-- Langages -->
-    <div class="skills">
-		<span>PHP OO 7+</span>
-		<span>JavaScript (ES6+)</span>
-		<span>HTML5 / CSS3</span>
-		<span>SQL (MySQL, MS SQL Server)</span>
-		<span>Java</span>
-		<span>Laravel</span>
-		<span>Symfony</span>
-		<span>CakePHP</span>
-		<span>Vue.js</span>
-		<span>WordPress</span>
-		<span>PHPUnit</span>
-		<span data-fr="Tests unitaires" data-en="Unit Testing">Tests unitaires</span>
-		<span data-fr="Support tests d’acceptation" data-en="Acceptance Testing Support">Support tests d’acceptation</span>
-		<span>jQuery</span>
-		<span>Bootstrap</span>
-		<span>XML / JSON</span>
-		<span data-fr="Design responsive" data-en="Responsive Design">Design responsive</span>
-		<span>Linux (commandes de base)</span>
-		<span>Git / GitLab</span>
-		<span>Docker</span>
-		<span>Jira</span>
-		<span>UML</span>
-		<span>Agile (Scrum)</span>
-		<span data-fr="Analyse technique et fonctionnelle" data-en="Technical & Functional Analysis">Analyse technique et fonctionnelle</span>
-		<span>API REST</span>
-		<span>SOAP</span>
-		<span data-fr="Optimisation des performances" data-en="Performance Optimization">Optimisation des performances</span>
-		<span data-fr="Performance & sécurité" data-en="Performance & Security">Performance & sécurité</span>
-    </div>
-
-  </div>
-</section>
-
-
-  <!-- CONTACT -->
-  <section id="contact" class="container text-center">
-    <h2 data-fr="Contact" data-en="Contact">Contact</h2>
-    <p>📧 ilham.naitmbarek@gmail.com</p>
-    <p>
-      🔗 <a href="https://www.linkedin.com/in/ilham-nait-mbarek/" target="_blank">LinkedIn</a> | 
-      💻 <a href="https://github.com/ilhamnait" target="_blank">GitHub</a>
-    </p>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <span data-fr="© 2025 - Site créé par Ilham Nait Mbarek | Développé avec HTML, CSS & Bootstrap"
-          data-en="© 2025 - Website created by Ilham Nait Mbarek | Built with HTML, CSS & Bootstrap">
-          © 2025 - Site créé par Ilham Nait Mbarek | Développé avec HTML, CSS & Bootstrap
-    </span>
-  </footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/script.js"></script>
-</body>
+   <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Les ruches de Mouad</title>
+      <meta name="description" content="Vente de miel artisanal, naturel et local. Découvrez nos variétés, nos valeurs et commandez en ligne." />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="css/style.css">
+   </head>
+   <body>
+      <!-- Navbar --> 
+      <nav class="navbar navbar-expand-lg fixed-top">
+         <div class="container">
+            <a class="navbar-brand fw-bold" href="#"> 
+            <img src="images/logoma.png" alt="Logo miel" width="50" height="70" class="rounded me-2"> Les ruches de Mouad </a> 
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Basculer la navigation"> <span class="navbar-toggler-icon"></span> </button> 
+            <div class="collapse navbar-collapse" id="navMain">
+               <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                  <li class="nav-item"><a class="nav-link" href="#produits">Produits</a></li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="#temoignages">Avis</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="#faq">FAQ</a>
+                  </li>
+                  <li class="nav-item"><a class="btn btn-primary ms-lg-3 mt-2 mt-lg-0" href="#contact">Contact</a>
+                  </li>
+               </ul>
+            </div>
+         </div>
+      </nav>
+      <!-- Hero --> 
+      <header class="hero">
+         <div class="bee-shape"></div>
+         <div class="container">
+            <div class="row align-items-center g-5">
+               <div class="col-lg-6">
+                  <h1 class="display-5 fw-bold lh-1 section-title">Le goût authentique du miel</h1>
+                  <p class="lead mt-3">Nos miels sont récoltés avec soin dans des ruchers respectueux des abeilles et de la nature. Découvrez des variétés riches en arômes et en bienfaits.</p>
+                  <div class="d-flex gap-3 mt-4"> <a href="#produits" class="btn btn-primary btn-lg">Voir nos miels</a> </div>
+               </div>
+               <div class="col-lg-6"> <img class="img-fluid rounded-4 shadow" src="images/miel.png" alt="Les ruches de Mouad"> </div>
+            </div>
+         </div>
+      </header>
+      <!-- Produits --> 
+      <section id="produits" class="py-5">
+         <div class="container">
+         <div class="d-flex justify-content-between align-items-end mb-4">
+            <h2 class="section-title h1">Nos produits</h2>
+         </div>
+         <div class="row g-4">
+            <!-- Produit 1 -->
+            <div class="col-md-6 col-lg-4">
+               <div class="product-card h-100">
+                  <img class="product-img" src="images/colza.jpeg" alt="Miel de Colza">
+                  <div class="p-3">
+                     <div class="d-flex justify-content-between align-items-start">
+                        <h3 class="h5 mb-1">Miel de Colza</h3>
+                     </div>
+                     <p class="small-muted mb-2">Le miel de colza, l’un des premiers miels récoltés au printemps, séduit par sa couleur dorée et sa douce saveur sucrée. Très populaire en Europe, il provient des vastes floraisons de colza printanières.</p>
+                     <ul class="list-unstyled small mb-3">
+                        <li><span class="icon-check me-2">✔</span>Pot 500g</li>
+                        <li><span class="icon-check me-2">✔</span>Origine: Eure-et-Loir, France</li>
+                     </ul>
+                     <div class="d-flex justify-content-between align-items-center">
+                        <strong class="fs-5">9€</strong>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- Produit 2 -->
+            <div class="col-md-6 col-lg-4">
+               <div class="product-card h-100">
+                  <img class="product-img" src="images/chataignier.jpeg" alt="Miel de Châtaignier">
+                  <div class="p-3">
+                     <div class="d-flex justify-content-between align-items-start">
+                        <h3 class="h5 mb-1">Miel de Châtaignier</h3>
+                     </div>
+                     <p class="small-muted mb-2">Le miel de châtaignier du Mas des Abeilles séduit par son goût puissant, boisé et légèrement amer. Ce miel sombre et aromatique est idéal pour ceux qui apprécient les saveurs intenses et de caractère.</p>
+                     <ul class="list-unstyled small mb-3">
+                        <li><span class="icon-check me-2">✔</span>Pot 500g</li>
+                        <li><span class="icon-check me-2">✔</span>Origine: Eure-et-Loir, France</li>
+                     </ul>
+                     <div class="d-flex justify-content-between align-items-center">
+                        <strong class="fs-5">10€</strong>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- Produit 3 -->
+            <div class="col-md-6 col-lg-4">
+               <div class="product-card h-100">
+                  <img class="product-img" src="images/foret.jpeg" alt="Miel de Forêt">
+                  <div class="p-3">
+                     <div class="d-flex justify-content-between align-items-start">
+                        <h3 class="h5 mb-1">Miel de Forêt</h3>
+                     </div>
+                     <p class="small-muted mb-2">Le miel de forêt est un miel multifloral, souvent obtenu à partir du miellat (une sécrétion sucrée d'insectes comme les pucerons sur les arbres) et du nectar de fleurs sauvages</p>
+                     <ul class="list-unstyled small mb-3">
+                        <li><span class="icon-check me-2">✔</span>Pot 500g</li>
+                        <li><span class="icon-check me-2">✔</span>Origine: Eure-et-Loir, France</li>
+                     </ul>
+                     <div class="d-flex justify-content-between align-items-center">
+                        <strong class="fs-5">9€</strong>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- Valeurs --> 
+      <section id="temoignages" class="py-5">
+         <div class="container">
+            <h2 class="section-title h1 mb-4">Ils nous font confiance</h2>
+            <div class="row g-4">
+               <div class="col-md-6">
+                  <div class="testimonial">
+                     <p class="mb-2">“Miel excellent, on sent la différence avec les produits industriels. Livraison nickel.”</p>
+                     <div class="small-muted">— Ilham N., Issy-les-moulineaux</div>
+                  </div>
+               </div>
+               <div class="col-md-6">
+                  <div class="testimonial">
+                     <p class="mb-2">“Le miel de châtaignier est incroyable avec les fromages. Je recommande !”</p>
+                     <div class="small-muted">— Emma M., Paris</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- FAQ --> 
+      <section id="faq" class="py-5">
+         <div class="container">
+            <h2 class="section-title h1 mb-4">Questions fréquentes</h2>
+            <div class="accordion faq" id="faqAccordion">
+               <div class="accordion-item border-0 mb-3">
+                  <h2 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Votre miel est-il pasteurisé ?</button> </h2>
+                  <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                     <div class="accordion-body"> Non. Nous ne pasteurisons pas le miel afin de préserver ses arômes et enzymes naturels. </div>
+                  </div>
+               </div>
+               <div class="accordion-item border-0 mb-3">
+                  <h2 class="accordion-header"> 
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Proposez-vous des formats professionnels ?</button> 
+                  </h2>
+                  <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                     <div class="accordion-body"> Oui, sur demande. Contactez-nous pour des seaux de 5kg, 10kg, etc. </div>
+                  </div>
+               </div>
+               <div class="accordion-item border-0 mb-3">
+                  <h2 class="accordion-header"> 
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">Comment conserver le miel ?</button>
+                  </h2>
+                  <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                     <div class="accordion-body"> À l’abri de la lumière et de la chaleur. La cristallisation est naturelle et n’altère pas la qualité. </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- Contact / Commande --> 
+      <section id="contact" class="py-5">
+         <div class="container">
+            <div class="row g-4">
+               <div class="col-lg-6">
+                  <h2 class="section-title h1 mb-3">Contact & commandes</h2>
+                  <div class="mt-3 small-muted">
+                     <strong>Email:</strong> boudouhmouad@gmx.fr </br>
+                     <strong>Mobile:</strong> +33 7 71 77 44 99 </br>
+                     <strong>Atelier:</strong> 14 rue Frédéric passy bâtiment B, 28100 Dreux
+                  </div>
+               </div>
+               <div class="col-lg-6">
+                  <h3 class="h5 mb-3">Où nous trouver</h3>
+                  <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow">
+                     <iframe
+                        src="https://www.google.com/maps?q=14+Rue+Frederic+Passy+bâtiment+B,+28100+Dreux,+France&output=embed"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- Footer --> 
+      <footer class="footer py-4">
+         <div class="container">
+            <div class="row g-3 align-items-center">
+               <div class="col-md-6">
+                  <div class="d-flex align-items-center gap-2"> <img src="images/logoma.png"  alt="Logo miel" width="28" height="28" class="rounded"> 
+                     <strong>Les ruches de Mouad</strong> 
+                  </div>
+                  <div class="small mt-2">Apiculteurs passionnés — Depuis 2025</div>
+               </div>
+            </div>
+         </div>
+      </footer>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
+   </body>
 </html>
